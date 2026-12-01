@@ -72,7 +72,7 @@
       "name": "Sale products",
       "settings": {
         "title": "These Items Are On Sale",
-        "collection": "cutting-boards",
+        "collection": "all-active-products",
         "only_sale": true,
         "show_filters": false,
         "empty_text": "No sale products found.",
